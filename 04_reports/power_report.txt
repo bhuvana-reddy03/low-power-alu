@@ -1,0 +1,13 @@
+Power Analysis Report
+
+Conventional ALU:
+- Continuous clock switching
+- Higher dynamic power consumption
+
+Low Power ALU:
+- Clock gating disables unnecessary switching
+- Reduced switching activity
+- Improved power efficiency
+
+Conclusion:
+Clock gating effectively reduces dynamic power consumption in digital circuits.

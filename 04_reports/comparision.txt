@@ -1,0 +1,9 @@
+Comparison Report
+
+-----------------------------------------
+Feature            Conventional   Low Power
+-----------------------------------------
+Clock Activity     High           Reduced
+Power Consumption  Higher         Lower
+Efficiency         Normal         Improved
+-----------------------------------------

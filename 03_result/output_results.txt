@@ -1,0 +1,14 @@
+Simulation Output Results
+
+Opcode 000 -> Addition
+Opcode 001 -> Subtraction
+Opcode 010 -> AND
+Opcode 011 -> OR
+Opcode 100 -> XOR
+
+Clock Gating:
+Enable = 1 -> ALU Active
+Enable = 0 -> Clock Disabled
+
+Result:
+Reduced switching activity observed during clock gating.
